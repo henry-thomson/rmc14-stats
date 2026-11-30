@@ -1,0 +1,779 @@
+maps:
+- Almayer
+- LV-522 Chance's Claim
+gamemode: Distress Signal
+roundEndPlayers:
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDefender
+  playerGuid: 52792271-ade7-4c5e-9505-20b9870b0e6f
+  playerICName: Mature Defender (QT-327)
+  playerOOCName: Aanallein
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoLurker
+  - CMXenoDrone
+  - CMXenoLurker
+  playerGuid: 52792271-ade7-4c5e-9505-20b9870b0e6f
+  playerICName: Young Lurker (QT-64)
+  playerOOCName: Aanallein
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCargoTech
+  playerGuid: d3489ac8-f60f-469a-86eb-eb54efa42de1
+  playerICName: Bohn 'Zombie' Griff
+  playerOOCName: Adsyojoe
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoRavager
+  - CMXenoRavager
+  playerGuid: a373d8e8-915f-4488-84d4-4bda509c07b3
+  playerICName: Prime Ravager (RUN-407)
+  playerOOCName: anxiousmist664
+- observer: True
+  antagPrototypes: []
+  jobPrototypes: []
+  playerGuid: 2e330165-824a-4716-bb25-0ef5cbaa86fd
+  playerICName: Bailey Warren
+  playerOOCName: arcuz
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: 2e330165-824a-4716-bb25-0ef5cbaa86fd
+  playerICName: Fledgling Child (BW-719)
+  playerOOCName: arcuz
+- antagPrototypes: []
+  jobPrototypes:
+  - RMCSurvivorForeconSupportTech
+  playerGuid: db2d6904-8871-4368-9723-65cef8f1a4d1
+  playerICName: Shines-The-Brightest
+  playerOOCName: ArtemisYK
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDrone
+  playerGuid: af654ead-3d63-48fd-ae8b-bd6c75e7cee0
+  playerICName: Elder Drone (AF-142-T)
+  playerOOCName: Astraloka
+- antagPrototypes: []
+  jobPrototypes:
+  - CMMaintTech
+  playerGuid: afc57f0b-76dc-4935-92b3-dfdba1899f89
+  playerICName: Rosita Alvarez
+  playerOOCName: Average
+- antagPrototypes: []
+  jobPrototypes:
+  - CMChiefMP
+  playerGuid: 07b722a8-d94a-44e4-b7db-21622527c798
+  playerICName: Spip 'Totally Planned' Kause
+  playerOOCName: Banana_boi
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCombatTech
+  playerGuid: 12b35389-536a-4116-93ba-63e4be61c235
+  playerICName: Beth Bell
+  playerOOCName: Bathball
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 49a19f12-26b4-404a-808b-516505fc709d
+  playerICName: High-Haired Johnny
+  playerOOCName: BehrInMind
+- antagPrototypes: []
+  jobPrototypes:
+  - CMWeaponsSpecialist
+  playerGuid: e3c541f8-19b8-4526-b034-88b194ed329c
+  playerICName: Ethan  Nordstrum
+  playerOOCName: bigman0923
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 8866c809-bcea-4013-ac4a-68e4859b36e3
+  playerICName: Grease 'Slimy' Stinkerson
+  playerOOCName: BillyBobJohnson
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoWarrior
+  playerGuid: d1ab3372-913c-4ef1-a4b1-9bd788a76a1e
+  playerICName: Young Warrior (AN-357-C)
+  playerOOCName: blight_13
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoRunner
+  - CMXenoRunner
+  - CMXenoRunner
+  playerGuid: 950b9521-ff3f-4fc2-ac51-b7fba220a1ab
+  playerICName: Mature Runner (CC-393)
+  playerOOCName: Blocks26
+- observer: True
+  antagPrototypes: []
+  jobPrototypes: []
+  playerGuid: 2ea6f669-9cad-4dc5-bf49-f29551b58444
+  playerICName: Lorenzo
+  playerOOCName: BloodySkull54
+- antagPrototypes: []
+  jobPrototypes:
+  - CMSquadLeader
+  playerGuid: bbf67db4-fc08-4723-8949-6bfadbc7acea
+  playerICName: Brady Ahmed
+  playerOOCName: Callua
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: e1c4fcda-ab51-43a6-95c7-5c4e66cfc38c
+  playerICName: Derick 'Naptime' Hunt
+  playerOOCName: Carcc
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  - CMXenoParasite
+  playerGuid: fe0fbeb0-b838-46eb-b0df-f449d5d7d3ec
+  playerICName: Young Child (XX-611)
+  playerOOCName: Castle1
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoLarva
+  playerGuid: fe0fbeb0-b838-46eb-b0df-f449d5d7d3ec
+  playerICName: Little Larva (XX-114)
+  playerOOCName: Castle1
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoRunner
+  playerGuid: fe0fbeb0-b838-46eb-b0df-f449d5d7d3ec
+  playerICName: Young Runner (XX-760)
+  playerOOCName: Castle1
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: fe0fbeb0-b838-46eb-b0df-f449d5d7d3ec
+  playerICName: Young Child (XX-275)
+  playerOOCName: Castle1
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: fe0fbeb0-b838-46eb-b0df-f449d5d7d3ec
+  playerICName: Young Child (XX-189)
+  playerOOCName: Castle1
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: fe0fbeb0-b838-46eb-b0df-f449d5d7d3ec
+  playerICName: Young Child (XX-989)
+  playerOOCName: Castle1
+- antagPrototypes: []
+  jobPrototypes:
+  - CMHospitalCorpsman
+  playerGuid: 2a604c51-3d55-45c3-9566-09de963a02b5
+  playerICName: Dahlia Droop
+  playerOOCName: catnorf
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 51a22654-257c-467a-8e97-595560c64203
+  playerICName: Noms-the-Wires
+  playerOOCName: Catterpillow
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoQueen
+  playerGuid: 4e49c9e8-24f6-48fc-b3e1-e246c2e72bca
+  playerICName: Ancient Queen (NSKO)
+  playerOOCName: CayDaShork
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: f64a0ecd-c5cb-4a37-9867-bef708d2dbf6
+  playerICName: Lardbeard
+  playerOOCName: Chicky_Lumps
+- antagPrototypes: []
+  jobPrototypes:
+  - CMDoctor
+  playerGuid: 95e3e38c-0860-4eff-aca9-a8912086538a
+  playerICName: Connor 'Caves' Cadis
+  playerOOCName: Chitin
+- antagPrototypes: []
+  jobPrototypes:
+  - CMDoctor
+  playerGuid: 0a4bff36-ecf7-4cf0-beba-fb9988dfbd6e
+  playerICName: Zoey Cattrell
+  playerOOCName: Cold_Ay
+- observer: True
+  antagPrototypes: []
+  jobPrototypes: []
+  playerGuid: dd52fc74-33be-46d0-a254-35794c829559
+  playerICName: Deliah Rothman
+  playerOOCName: Confused_Soul
+- antagPrototypes: []
+  jobPrototypes:
+  - CMSmartGunOperator
+  playerGuid: 543c2e5d-86af-47ba-8869-6c35fe625606
+  playerICName: Lava-Wader
+  playerOOCName: CrimsonJupiter
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCombatTech
+  playerGuid: fe6576ca-8eb8-4588-b974-fda5e55bc8ca
+  playerICName: Daniel Angulo
+  playerOOCName: Dapple27
+- antagPrototypes: []
+  jobPrototypes:
+  - CMSmartGunOperator
+  playerGuid: 4f7ca522-1e08-41ad-87f9-9d35b92c3776
+  playerICName: Protect-The-Fallen
+  playerOOCName: DeoxNirviS
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCombatTech
+  playerGuid: 264daa59-2329-4ebf-90d5-2cf09343b8a9
+  playerICName: Therlon Sword
+  playerOOCName: DiamondSwordy
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDrone
+  - CMXenoDrone
+  playerGuid: aa507425-17c9-4f6f-863e-9346a22bf217
+  playerICName: Elder Drone (HS-707-P)
+  playerOOCName: Discomonkey
+- antagPrototypes: []
+  jobPrototypes:
+  - CMPilotDropship
+  playerGuid: 5d804f46-a336-4e6a-8638-4e591e741d00
+  playerICName: Ashlyn Winters
+  playerOOCName: DLEtna
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoRunner
+  playerGuid: e03bae9a-aa55-4f4b-a44f-878c4d175ce5
+  playerICName: Prime Runner (RO-870-UN)
+  playerOOCName: dogjeff07
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 7eb7e201-4f1b-4a8b-a961-83d7f473beba
+  playerICName: Ronald Earl
+  playerOOCName: dottymint
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoPraetorian
+  - CMXenoPraetorian
+  playerGuid: 651e5bc0-5928-422d-89b2-ac007967ea60
+  playerICName: Young Praetorian (HO-259-N)
+  playerOOCName: ED209
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDefender
+  - CMXenoDefender
+  playerGuid: 360eb99e-edce-4412-82e1-9ab84bfd7c5c
+  playerICName: Young Defender (BOX-566)
+  playerOOCName: Ergovisavi
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  - CMXenoParasite
+  playerGuid: 360eb99e-edce-4412-82e1-9ab84bfd7c5c
+  playerICName: Veteran Child (BOX-423)
+  playerOOCName: Ergovisavi
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  - CMXenoParasite
+  playerGuid: 360eb99e-edce-4412-82e1-9ab84bfd7c5c
+  playerICName: Veteran Child (BOX-798)
+  playerOOCName: Ergovisavi
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDefender
+  - CMXenoDefender
+  playerGuid: 360eb99e-edce-4412-82e1-9ab84bfd7c5c
+  playerICName: Young Defender (BOX-684)
+  playerOOCName: Ergovisavi
+- observer: True
+  antagPrototypes: []
+  jobPrototypes: []
+  playerGuid: 2da55715-682c-4203-a5a6-de5a9e8dfa51
+  playerICName: Bipple Bip
+  playerOOCName: FabergeSalad
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 22d896cb-ce51-424e-87a3-627f67bc11e8
+  playerICName: Raja Jackson
+  playerOOCName: Fenris_Valhals
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCombatTech
+  playerGuid: b8b85374-b6f0-44a7-b5de-739b8a901b96
+  playerICName: Arturo 'Bearcat' Kusuma
+  playerOOCName: Fey
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 01b3fb27-3017-4cac-aef9-22775032bd4c
+  playerICName: Elain 'Princess' Rippey
+  playerOOCName: Flarglarbins
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: 24238e8c-ef24-4002-a34c-e9792696c9ad
+  playerICName: Fledgling Child (OSO-476)
+  playerOOCName: Forager
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoLesserDrone
+  playerGuid: 24238e8c-ef24-4002-a34c-e9792696c9ad
+  playerICName: Mature Lesser Drone (OSO-265)
+  playerOOCName: Forager
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: 24238e8c-ef24-4002-a34c-e9792696c9ad
+  playerICName: Fledgling Child (OSO-92)
+  playerOOCName: Forager
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoRavager
+  - CMXenoRavager
+  playerGuid: 24238e8c-ef24-4002-a34c-e9792696c9ad
+  playerICName: Elder Ravager (OSO-81)
+  playerOOCName: Forager
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCMO
+  playerGuid: 3422c1a0-71a0-4715-8592-00c5d6f92974
+  playerICName: Alicor 'Pinkie' Merow
+  playerOOCName: foxerisreal
+- antagPrototypes: []
+  jobPrototypes:
+  - CMIntelOfficer
+  playerGuid: 9d95fbe2-0ce1-4e5b-9805-3a1fc8e1c01e
+  playerICName: Adam 'Salamander' Thatcher
+  playerOOCName: GentlemanBlaidd
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 93ba9934-a127-4306-ac0c-e395c309e55d
+  playerICName: Hano
+  playerOOCName: gonz0
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCombatTech
+  playerGuid: 06e778d7-efca-4229-a8a2-4c0f8f25a725
+  playerICName: Dan Khein
+  playerOOCName: Gregthelocaldumbass
+- observer: True
+  antagPrototypes: []
+  jobPrototypes: []
+  playerGuid: 197cfcfb-9003-4cb1-a166-2904e9f9fc16
+  playerICName: Buries-the-Hatchet
+  playerOOCName: gruesomegray
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDrone
+  - CMXenoDrone
+  playerGuid: 197cfcfb-9003-4cb1-a166-2904e9f9fc16
+  playerICName: Ancient Drone (YA-610-OI)
+  playerOOCName: gruesomegray
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: 197cfcfb-9003-4cb1-a166-2904e9f9fc16
+  playerICName: Fledgling Child (YA-800-OI)
+  playerOOCName: gruesomegray
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: 197cfcfb-9003-4cb1-a166-2904e9f9fc16
+  playerICName: Fledgling Child (YA-361-OI)
+  playerOOCName: gruesomegray
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoParasite
+  playerGuid: 4246d112-a003-4565-aeac-538bc20f456e
+  playerICName: Veteran Child (GOR-163)
+  playerOOCName: Hambrogor
+- observer: True
+  antagPrototypes: []
+  jobPrototypes: []
+  playerGuid: 4246d112-a003-4565-aeac-538bc20f456e
+  playerICName: The Fruit of Ignorance
+  playerOOCName: Hambrogor
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: ea9a8605-70e3-4a55-adda-c7ffe5afccf1
+  playerICName: Mackenzie Schofield
+  playerOOCName: Heavyswep
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoLarva
+  playerGuid: 6d9665ac-d279-4b4f-a86a-35e1ed5bcc96
+  playerICName: Mature Larva (DAD-840)
+  playerOOCName: HELSINGER
+- antagPrototypes: []
+  jobPrototypes:
+  - CMHospitalCorpsman
+  playerGuid: c300be24-6f08-4c9a-bd0d-19daf02df9fe
+  playerICName: Sera Valerie
+  playerOOCName: HitbyaParkedCar
+- observer: True
+  antagPrototypes: []
+  jobPrototypes: []
+  playerGuid: a6e4d6b0-e6bd-40a5-9205-f791faeb809f
+  playerICName: Skaleel-Ahaht
+  playerOOCName: illusoryAri
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 66fe5ab2-e6c9-4974-afc6-2959dc77d9ce
+  playerICName: Sawyer Bertholdt
+  playerOOCName: javadnk
+- antagPrototypes: []
+  jobPrototypes:
+  - CMSmartGunOperator
+  playerGuid: 247d5738-828d-4890-bf53-2df9a884df91
+  playerICName: Kalakian
+  playerOOCName: Kalakian
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoBoiler
+  playerGuid: 0a61b2aa-31af-4a46-9664-0d69cc9e4781
+  playerICName: Mature Boiler (OV-65-O)
+  playerOOCName: Kazo_Freeheart
+- antagPrototypes: []
+  jobPrototypes:
+  - CMHospitalCorpsman
+  playerGuid: de2ad278-dbea-4b8a-876a-3b93ee93fae8
+  playerICName: Leon Barkhart
+  playerOOCName: kingfisher
+- antagPrototypes: []
+  jobPrototypes:
+  - CMSquadLeader
+  playerGuid: fcf20a4d-7bf2-4871-9c2d-ca3167a659b9
+  playerICName: Victoria Valdez
+  playerOOCName: kiorirariro
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoHivelord
+  - CMXenoHivelord
+  playerGuid: 2edc033f-c48b-4e65-9c0f-4a304f7ca8a9
+  playerICName: Mature Hivelord (NC-623)
+  playerOOCName: KitCook
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 1a074d28-a0de-4970-a88c-3f2776d77128
+  playerICName: Nhejala
+  playerOOCName: Kwazigraw
+- antagPrototypes: []
+  jobPrototypes:
+  - CMWeaponsSpecialist
+  playerGuid: b9db3e6b-d21c-4532-9fda-a6394a4da3ce
+  playerICName: Kazo-Nazo
+  playerOOCName: Lamp_Guy
+- antagPrototypes: []
+  jobPrototypes:
+  - CMDropshipCrewChief
+  playerGuid: 42a26058-4576-48dc-844b-f87609699972
+  playerICName: Pebble 'Buddy' Leafstream
+  playerOOCName: LoveRedeemed
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCombatTech
+  playerGuid: 7b3ab01f-d0be-4130-ab5b-3550acb85300
+  playerICName: Abel Green
+  playerOOCName: mathom
+- antagPrototypes: []
+  jobPrototypes:
+  - CMAuxiliarySupportOfficer
+  playerGuid: e213fc1b-eb17-4b67-9f32-0096feaefe37
+  playerICName: Cedrik Steel
+  playerOOCName: megg123
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 7c540e11-d989-438a-a777-bcb3ea88c6cc
+  playerICName: Iora Rose
+  playerOOCName: MimosaReev
+- antagPrototypes: []
+  jobPrototypes:
+  - CMQuartermaster
+  playerGuid: fbecf0e4-fe0c-41fc-a136-12804f260378
+  playerICName: Minji 'Failsafe' Kilgrim
+  playerOOCName: Minji_Leventis
+- antagPrototypes: []
+  jobPrototypes:
+  - CMIntelOfficer
+  playerGuid: d4b8cf96-c8cd-4f23-9a52-744497ca6eb7
+  playerICName: Mixes-the-Fuel
+  playerOOCName: MixMash
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDefender
+  playerGuid: 960ef922-ca31-401e-9a34-8d51aedbbd61
+  playerICName: Young Defender (XX-695)
+  playerOOCName: ModeratetoBelowAverage
+- antagPrototypes: []
+  jobPrototypes:
+  - CMFireteamLeader
+  playerGuid: d0f42d35-244b-4e58-93cf-b20b5e42839e
+  playerICName: Willow Zania
+  playerOOCName: Moon_Vatia
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoLesserDrone
+  playerGuid: 06da298a-b23a-42d0-873d-7a9a57822575
+  playerICName: Young Lesser Drone (LE-819)
+  playerOOCName: Mundra
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoSentinel
+  playerGuid: 06da298a-b23a-42d0-873d-7a9a57822575
+  playerICName: Young Sentinel (LE-40)
+  playerOOCName: Mundra
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoLesserDrone
+  playerGuid: 06da298a-b23a-42d0-873d-7a9a57822575
+  playerICName: Young Lesser Drone (LE-405)
+  playerOOCName: Mundra
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoWarrior
+  playerGuid: 06da298a-b23a-42d0-873d-7a9a57822575
+  playerICName: Young Warrior (LE-299)
+  playerOOCName: Mundra
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoLesserDrone
+  playerGuid: 06da298a-b23a-42d0-873d-7a9a57822575
+  playerICName: Young Lesser Drone (LE-708)
+  playerOOCName: Mundra
+- antagPrototypes: []
+  jobPrototypes:
+  - CMMessTech
+  playerGuid: ecb46485-1660-4b92-99b9-21ad29b46a17
+  playerICName: Lave 'CCO' Lonomia
+  playerOOCName: Nakesone
+- antagPrototypes: []
+  jobPrototypes:
+  - CMHospitalCorpsman
+  playerGuid: dc611aba-1e85-48fe-afad-95d22a05e0ae
+  playerICName: Altar Winter
+  playerOOCName: Nepperoni
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoBurrower
+  - CMXenoDrone
+  playerGuid: e2b9771b-9afe-4bbd-9db5-35c651b757ee
+  playerICName: Young Burrower (XA-847)
+  playerOOCName: NickSpade
+- antagPrototypes: []
+  jobPrototypes:
+  - CMHospitalCorpsman
+  playerGuid: a68f6871-68d9-4f74-9586-88d8105b407e
+  playerICName: Tempest Wyndstream
+  playerOOCName: Null_Proto
+- antagPrototypes: []
+  jobPrototypes:
+  - CMLiaison
+  playerGuid: 493f8e55-75df-4418-974e-51561801c689
+  playerICName: Jeremiah Burris
+  playerOOCName: OguriCapGaming
+- antagPrototypes: []
+  jobPrototypes:
+  - CMWeaponsSpecialist
+  playerGuid: 92a5346b-bd9c-47b6-8e6e-adf8e13f53ca
+  playerICName: Tasha 'Fumbles' Serrcof
+  playerOOCName: Operator_Talon5
+- antagPrototypes: []
+  jobPrototypes:
+  - RMCSurvivorForeconSquadLeader
+  playerGuid: 63f96eea-f16f-44c3-9492-0ff9fc58dc2c
+  playerICName: Scrub McNeuer
+  playerOOCName: Paganist
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 471d6f7f-05bd-4b74-8163-c4de9f47cdce
+  playerICName: Polishes-the-Boots
+  playerOOCName: Polisho
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDrone
+  - CMXenoHivelord
+  playerGuid: 362e8fc3-767a-44eb-84b4-fc9821eeaed0
+  playerICName: Young Drone (SO-845)
+  playerOOCName: PoskiToast
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDrone
+  playerGuid: 362e8fc3-767a-44eb-84b4-fc9821eeaed0
+  playerICName: Young Drone (SO-771)
+  playerOOCName: PoskiToast
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 09921210-cd3f-4c7d-b117-9b66a6f43398
+  playerICName: Samuel Starseeker
+  playerOOCName: Puggith
+- antagPrototypes: []
+  jobPrototypes:
+  - RMCSurvivorForeconSniper
+  playerGuid: 75a95ce2-46bf-44c7-b913-480cfa67a4bf
+  playerICName: Aurora 'Birdcage' Hopheart
+  playerOOCName: raefromjp
+- observer: True
+  antagPrototypes: []
+  jobPrototypes: []
+  playerGuid: 883c51df-7fcf-4aa7-bc88-f74f4278c461
+  playerICName: Che Min
+  playerOOCName: ramboidk32
+- antagPrototypes: []
+  jobPrototypes:
+  - CMPilotGunship
+  playerGuid: 7a502636-8c1a-4551-99b1-b01e9a0a2e5a
+  playerICName: Danila 'Shiny' Schludenko
+  playerOOCName: RatBastard3110
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoSentinel
+  playerGuid: de0a5973-62d1-4152-9a0d-9b6661aee90a
+  playerICName: Young Sentinel (DO-280-E)
+  playerOOCName: rotyeen
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoPraetorian
+  - CMXenoPraetorian
+  playerGuid: de0a5973-62d1-4152-9a0d-9b6661aee90a
+  playerICName: Young Praetorian (DO-727-E)
+  playerOOCName: rotyeen
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoDrone
+  - CMXenoHivelord
+  playerGuid: db50e5c1-5253-4480-b4dc-cb287f605cb5
+  playerICName: Young Drone (DO-13)
+  playerOOCName: SanityGecko
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 567c7bcd-de6f-4705-afde-63d88dda0adf
+  playerICName: Kingston Harris
+  playerOOCName: SenseiStereo
+- antagPrototypes: []
+  jobPrototypes:
+  - CMSquadLeader
+  playerGuid: 98cd8082-1324-44d8-b30a-aae92e07fc08
+  playerICName: Darline 'Brat' Woods
+  playerOOCName: suriloveslazerkiwis
+- antagPrototypes: []
+  jobPrototypes:
+  - CMFireteamLeader
+  playerGuid: 84698f2b-cf31-411e-8e37-124ec97d8a8e
+  playerICName: Nephele 'Nurse' Sparkdrawn
+  playerOOCName: ThaiNoodles
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 913e5ac4-38cf-4cbc-85fa-7c4e6eedcb11
+  playerICName: Neah Pollyn
+  playerOOCName: TheFairyKings
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: cf4ee35a-e54d-4008-8c4f-08a002067b3a
+  playerICName: Enrico Madrigal
+  playerOOCName: TheGreatShield
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoHivelord
+  playerGuid: d10b31b9-9e68-4413-8037-1367dae759b0
+  playerICName: Young Hivelord (EU-156-L)
+  playerOOCName: thejpg
+- antagPrototypes: []
+  jobPrototypes:
+  - CMFireteamLeader
+  playerGuid: 3269392e-bf5a-4c7f-9ad0-4af12d49a4c0
+  playerICName: Cooper Briner
+  playerOOCName: TheWaffleMan
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: f4109264-4e13-4ceb-95c3-d9481777bdc4
+  playerICName: Ricky 'Lead Head' Nguyen
+  playerOOCName: theyreinthetreez
+- antagPrototypes: []
+  jobPrototypes:
+  - CMExecutiveOfficer
+  playerGuid: d88a02ed-2ed9-46b2-bbd2-21a3a7404758
+  playerICName: Halene Ikari
+  playerOOCName: userfacethis
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoBoiler
+  - CMXenoBoiler
+  playerGuid: c0d7ab0c-285f-4ea2-a792-91800086a7a0
+  playerICName: Mature Boiler (IV-996-Y)
+  playerOOCName: Vari
+- antagPrototypes: []
+  jobPrototypes:
+  - CMCombatTech
+  playerGuid: affd3237-a917-4f66-8125-fd590b85baab
+  playerICName: Rorik 'Guppy' Harder
+  playerOOCName: Vatalyst
+- antagPrototypes: []
+  jobPrototypes:
+  - RMCSurvivorForeconSmartgunOperator
+  playerGuid: a3ec7a15-f7cb-4a24-abdb-467bef9cced9
+  playerICName: Emiko AW Kaiten
+  playerOOCName: Vixting
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 041add93-7340-4e79-bab2-2f196b51f3ee
+  playerICName: Mike Rouchere
+  playerOOCName: WayneKerr
+- antagPrototypes: []
+  jobPrototypes:
+  - CMXenoHivelord
+  playerGuid: b7b04ade-4994-4823-98cf-cc4dbd001e17
+  playerICName: Young Hivelord (XX-311)
+  playerOOCName: WhoisDerek
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 609e7c03-0c77-4d5b-8fbf-aa83a9a145f0
+  playerICName: Zurimena Kalia
+  playerOOCName: Woebun
+- antagPrototypes: []
+  jobPrototypes:
+  - CMRifleman
+  playerGuid: 09cd6a6a-b552-4705-b274-322a788e103e
+  playerICName: Lacks-A-Thought
+  playerOOCName: XY_Soldat
+roundEndText: >2-
+
+  [color=green]The last of the xenonids were purged. It’s safe to breathe again... for now.[/color]
+
+
+  In memoriam of our fallen soldiers:
+
+  The Flower of Balance.
+
+
+
+
+
+  [bold]Operation funded by [color=green]the sale of Yeo's stew[/color]![/bold]
+
+
+
+  [bold]Hive established by [color=purple]Lilliths Xenonid Research Division[/color]![/bold]
+server_id: rmc14
+server_name: alamo
+roundId: 15647
+endTick: 31352951
+duration: 00:55:58.5966414
+fileCount: 848
+size: 116767784
+uncompressedSize: 931589738
+endTime: 24.04:29:12.2309092
+...
